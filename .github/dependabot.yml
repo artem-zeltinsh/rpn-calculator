@@ -1,0 +1,27 @@
+version: 2
+updates:
+  - package-ecosystem: "maven"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "saturday"
+    open-pull-requests-limit: 5
+    groups:
+      maven-plugins:
+        patterns:
+          - "*:*maven-plugin"
+          - "org.apache.maven.plugins:*"
+          - "org.codehaus.mojo:*"
+        update-types:
+          - "minor"
+          - "patch"          
+      minor-and-patch:
+        patterns:
+          - "*"
+        exclude-patterns:
+          - "*:*maven-plugin"
+          - "org.apache.maven.plugins:*"
+          - "org.codehaus.mojo:*"          
+        update-types:
+          - "minor"
+          - "patch"
