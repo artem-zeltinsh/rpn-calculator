@@ -7,7 +7,7 @@ RPN Calculator is a command-line Reverse Polish Notation calculator.
 * `exit` will finish the session.
 
 ## Prerequisites
-* Java 11
+* Java 25
 * Maven
 
 ## How to build and run
